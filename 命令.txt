@@ -1,0 +1,1 @@
+python train.py --img 640 --batch 24 --epochs 100 --data "E:\my_code\What-is-this-bird\cub_yolo_dataset\cub200.yaml"  --device 0  --cache disk --patience 10 --resume
