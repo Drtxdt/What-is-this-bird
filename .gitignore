@@ -259,4 +259,4 @@ fabric.properties
 
 #
 cub_yolo_dataset
-cub_yolo_dataset.zip
+cub_yolo_dataset.*

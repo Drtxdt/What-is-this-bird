@@ -16,6 +16,8 @@
 git clone https://github.com/Drtxdt/What-is-this-bird.git
 ```
 
+并从Release部分下载我拆分好的数据集
+
 然后切换工作目录：
 
 ```bash
@@ -27,6 +29,14 @@ cd What-is-this-bird
 ```bash
 pip install -r requirements.txt
 ```
+
+重新拼合数据集：
+
+```python
+python combine_dataset.py
+```
+
+并解压
 
 如果你想直接预测，可以将待测图片放入 `data/images` 文件夹中，然后运行：
 
